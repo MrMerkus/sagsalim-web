@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google" content="notranslate">
-  <meta name="description" content="Sağsalim ile koşu, bisiklet ve yürüyüş buluşmalarını düzenle. Rotayı çiz, karekodu paylaş ve etkinlik durumunu tek haritada gör.">
+  <meta name="description" content="Sağsalim ile koşu, bisiklet ve doğa yürüyüşü buluşmalarını düzenle. Rotayı çiz, karekodu paylaş ve etkinlik durumunu tek haritada gör.">
   <title>Sağsalim — Birlikte çık, sağ salim dön.</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="alternate" hreflang="en" href="en/index.html">
@@ -15,8 +15,9 @@
   <a class="skip" href="#icerik">İçeriğe geç</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="brand" href="index.html"><img src="favicon.png" alt="" width="36" height="36">Sağsalim</a>
-      <nav class="nav" aria-label="Site bağlantıları">
+      <a class="brand" href="index.html" aria-label="Sağsalim ana sayfa"><img src="wordmark.png" width="480" height="134" alt="Sağsalim"></a>
+      <nav aria-label="Site bağlantıları">
+        <a class="nav-wide" href="#rota-takibi">Rota takibi</a>
         <a class="nav-wide" href="#katilim">Nasıl çalışır?</a>
         <a class="nav-wide" href="#gizlilik">Gizlilik</a>
         <a class="language" lang="en" hreflang="en" href="en/index.html">English <span aria-hidden="true">↗</span></a>
@@ -25,176 +26,225 @@
   </header>
 
   <main id="icerik">
-    <section class="hero wrap" aria-labelledby="baslik" data-scene>
+    <section class="hero wrap" aria-labelledby="baslik" data-gallery>
       <div class="hero-copy">
-        <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Koşu / Bisiklet / Yürüyüş</p>
-        <h1 id="baslik">Birlikte çık,<br><em>sağ salim dön.</em></h1>
-        <p class="lede">Rotayı çiz, karekodu paylaş. Ekip yola çıktığında kimin rotada olduğunu ve kimin yardıma ihtiyaç duyduğunu tek haritada gör.</p>
-        <div class="actions">
-          <a class="button primary" href="sagsalim.apk" download>Android için indir <span aria-hidden="true">↓</span></a>
-          <a class="button" href="app/">Web’de aç <span aria-hidden="true">↗</span></a>
+        <div class="hero-copy-inner">
+          <p class="eyebrow">Koşu / Doğa yürüyüşü / Bisiklet</p>
+          <h1 id="baslik">Birlikte çık, <em>sağ salim dön.</em></h1>
+          <p class="lede">Rotayı çiz, karekodu paylaş. Ekip yola çıktığında kimin rotada olduğunu ve kimin yardıma ihtiyaç duyduğunu tek haritadan gör.</p>
+          <div class="actions">
+            <a class="button primary" href="sagsalim.apk" download>Android için indir <span aria-hidden="true">↓</span></a>
+            <a class="button" href="app/">Tarayıcıda aç <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
-      <figure class="hero-field">
-        <div class="hero-map map">
-          <span class="map-tag"><b>01</b> Çıkış</span>
-          <span class="north" aria-hidden="true">▲<br>K</span>
-          <svg viewBox="0 0 520 380" aria-hidden="true">
-            <defs>
-              <path id="parkur" d="M102 291c43 0 58-17 58-43v-29c0-27 19-42 49-42h47c26 0 45-17 45-42v-13c0-20 17-36 42-36h74" pathLength="1"/>
-            </defs>
-            <use href="#parkur" class="track-base"/>
-            <use href="#parkur" class="track-ink"/>
-            <circle class="map-start" cx="102" cy="291" r="10"/>
-            <circle class="map-end" cx="417" cy="86" r="6"/>
-            <g class="travelers">
-              <circle class="walker" cx="147" cy="273" r="8"/>
-              <circle class="walker" cx="214" cy="177" r="8"/>
-              <circle class="walker" cx="345" cy="86" r="8"/>
-            </g>
-          </svg>
-          <span class="map-status"><i class="mark on-route" aria-hidden="true"></i> Rotada</span>
-          <span class="map-scale" aria-hidden="true"></span>
+      <div class="gallery">
+        <div class="photo-stage" id="fotograf-kareleri" role="group" aria-label="Koşu fotoğrafları">
+          <figure class="slide" data-active>
+            <img src="foto/02-safak-kosu.jpg" width="1600" height="1066" alt="Güneş ufuktayken park yolunda koşan bir sporcu" fetchpriority="high">
+            <figcaption><span>01 / 03</span> İlk adım</figcaption>
+          </figure>
+          <figure class="slide diptych" aria-hidden="true">
+            <img src="foto/01-grup-kosu.jpg" width="800" height="1202" alt="Geniş bir caddede maraton koşan kalabalık" loading="lazy">
+            <img src="foto/05-saate-bakis.jpg" width="1600" height="1898" alt="Antrenman sırasında bilekteki akıllı saat" loading="lazy">
+            <figcaption><span>02 / 03</span> Aynı yolda</figcaption>
+          </figure>
+          <figure class="slide" aria-hidden="true">
+            <img src="foto/06-bitis-sevinc.jpg" width="1500" height="1000" alt="Bitiş çizgisinde kollarını kaldıran bir maraton koşucusu" loading="lazy">
+            <figcaption><span>03 / 03</span> Bitiş sevinci</figcaption>
+          </figure>
         </div>
-        <figcaption class="hero-caption">
-          <span><strong>Örnek rota</strong> · MrMerkuş Doğa Yürüyüşü</span>
-          <button type="button" class="motion-toggle" data-pause="Hareketi durdur" data-resume="Hareketi sürdür" hidden>Hareketi durdur</button>
-        </figcaption>
-      </figure>
+        <div class="gallery-controls">
+          <p>Koşunun üç anı</p>
+          <div class="gallery-buttons" role="group" aria-label="Koşu fotoğrafları" hidden>
+            <button type="button" data-slide="0" aria-label="Fotoğraf 1: İlk adım" aria-controls="fotograf-kareleri" aria-current="true">01</button>
+            <button type="button" data-slide="1" aria-label="Fotoğraf 2: Aynı yolda" aria-controls="fotograf-kareleri">02</button>
+            <button type="button" data-slide="2" aria-label="Fotoğraf 3: Bitiş sevinci" aria-controls="fotograf-kareleri">03</button>
+          </div>
+          <button type="button" class="pause" data-gallery-pause data-pause="Durdur" data-resume="Sürdür" aria-controls="fotograf-kareleri" hidden>Durdur</button>
+        </div>
+      </div>
+      <a class="hero-next" href="#rota-takibi">Rota takibini izle <span aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="band paper" id="katilim" aria-labelledby="katilim-baslik">
+    <section class="band alternate route-band" id="rota-takibi" aria-labelledby="rota-baslik">
       <div class="wrap">
-        <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Katılım / Üç adım</p>
+        <div class="section-intro">
+          <div><p class="eyebrow">01 / Rota takibi</p><h2 id="rota-baslik">Parkurda ne oluyor?</h2></div>
+          <p class="lede">Altı kişi aynı rotada. Biri rotadan sapıyor, bir diğeri yardım istiyor. Organizatör ne olduğunu harita ve listede görüyor.</p>
+        </div>
+        <div class="demo" data-demo
+             data-on="Rotada" data-off="Rotadan saptı" data-idle="Hareketsiz" data-help="Yardım istendi">
+          <div class="demo-toolbar">
+            <div class="demo-name"><span class="demo-grip" aria-hidden="true"></span><div><strong>Örnek parkur</strong><span>Organizatör görünümü</span></div></div>
+            <button type="button" class="pause" data-demo-pause data-pause="Durdur" data-resume="Sürdür" aria-controls="rota-ekrani" hidden>Durdur</button>
+          </div>
+          <div class="demo-screen" id="rota-ekrani">
+            <div class="route-map" aria-hidden="true">
+              <span class="north">K<b>▲</b></span>
+              <svg viewBox="0 0 420 304">
+                <path class="woods" d="M0 0H252L219 31 161 42 144 75 99 84 51 62 0 121ZM420 304H190L223 275 291 267 318 233 364 238 420 193Z"/>
+                <path class="water" d="M-9 173C66 114 136 173 198 115S297 54 323-10"/>
+                <path class="roads" d="M-4 274C41 213 100 182 143 180S204 125 241 117 304 124 352 88 384 72 427 68M67 308C110 266 163 251 201 258S271 256 293 220 351 187 426 164M159 258Q187 205 184 155M318 193Q315 151 286 120"/>
+                <path class="track-edge" d="M45 259C75 259 85 225 113 224S156 219 175 193 209 164 244 169 292 156 295 123 323 100 341 83 358 60 377 53"/>
+                <path class="track" data-track pathLength="1" d="M45 259C75 259 85 225 113 224S156 219 175 193 209 164 244 169 292 156 295 123 323 100 341 83 358 60 377 53"/>
+                <path class="branch" data-branch d="M0 0q17 5 30 27t44 30" transform="translate(191 177)"/>
+                <circle class="route-start" cx="45" cy="259" r="5"/>
+                <path class="finish-flag" d="M377 55V31h22v15h-22m0-8h22m-15-7v15m8-15v15"/>
+                <text class="map-label" x="20" y="285">Başlangıç</text>
+                <text class="map-label" x="365" y="24">Bitiş</text>
+                <g class="runner" data-runner data-mark="on" transform="translate(89 236)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">1</text>
+                </g>
+                <g class="runner" data-runner data-mark="on" transform="translate(121 225)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">2</text>
+                </g>
+                <g class="runner" data-runner data-mark="help" transform="translate(161 207)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">3</text>
+                </g>
+                <g class="runner" data-runner data-mark="help" transform="translate(265 225)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">4</text>
+                </g>
+                <g class="runner" data-runner data-mark="on" transform="translate(314 101)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">5</text>
+                </g>
+                <g class="runner" data-runner data-mark="on" transform="translate(348 76)">
+                  <circle class="beacon" r="16"/>
+                  <circle class="runner-on" r="9.5"/>
+                  <path class="runner-off" d="M0-12 11 8H-11Z"/>
+                  <path class="runner-help" d="M-4-10H4L10-4V4L4 10H-4L-10 4V-4Z"/>
+                  <text text-anchor="middle" y="3.7">6</text>
+                </g>
+              </svg>
+              <span class="map-scale" aria-hidden="true"></span>
+            </div>
+            <div class="roster">
+              <h3>Katılımcılar <span>06</span></h3>
+              <ul class="runner-list">
+                <li data-person data-mark="on">
+                  <span class="runner-index">01</span><strong lang="tr">Deniz</strong><i class="mark" data-mark="on" aria-hidden="true"></i> <span class="runner-status">Rotada</span>
+                </li>
+                <li data-person data-mark="on">
+                  <span class="runner-index">02</span><strong lang="tr">Mert</strong><i class="mark" data-mark="on" aria-hidden="true"></i> <span class="runner-status">Rotada</span>
+                </li>
+                <li data-person data-mark="help">
+                  <span class="runner-index">03</span><strong lang="tr">Ece</strong><i class="mark" data-mark="help" aria-hidden="true"></i> <span class="runner-status">Yardım istendi</span>
+                </li>
+                <li data-person data-mark="help">
+                  <span class="runner-index">04</span><strong lang="tr">Aslı</strong><i class="mark" data-mark="help" aria-hidden="true"></i> <span class="runner-status">Hareketsiz</span>
+                </li>
+                <li data-person data-mark="on">
+                  <span class="runner-index">05</span><strong lang="tr">Can</strong><i class="mark" data-mark="on" aria-hidden="true"></i> <span class="runner-status">Rotada</span>
+                </li>
+                <li data-person data-mark="on">
+                  <span class="runner-index">06</span><strong lang="tr">Duru</strong><i class="mark" data-mark="on" aria-hidden="true"></i> <span class="runner-status">Rotada</span>
+                </li>
+              </ul>
+              <div class="event-window">
+                <div class="event-card" data-event="0" data-mark="on" hidden><i class="mark" data-mark="on" aria-hidden="true"></i><div><strong>Ekip rotada</strong><p>6 katılımcı rotada ilerliyor.</p></div></div>
+                <div class="event-card" data-event="1" data-mark="off" hidden><i class="mark" data-mark="off" aria-hidden="true"></i><div><strong>Rotadan saptı</strong><p>Aslı parkurun dışına çıktı.</p></div></div>
+                <div class="event-card" data-event="2" data-mark="help" hidden><i class="mark" data-mark="help" aria-hidden="true"></i><div><strong>Hareketsiz</strong><p>Aslı aynı noktada kaldı.</p></div></div>
+                <div class="event-card" data-event="3" data-mark="help"><i class="mark" data-mark="help" aria-hidden="true"></i><div><strong>Yardım istendi</strong><p>Ece organizatörden yardım istedi.</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="demo-note">Bu bir gösterim; gerçek konum veya bildirim kullanılmaz.</p>
+      </div>
+    </section>
+
+    <section class="band" id="katilim" aria-labelledby="katilim-baslik">
+      <div class="wrap">
+        <p class="eyebrow">02 / Nasıl çalışır?</p>
         <h2 id="katilim-baslik">Bir rota, bir karekod.</h2>
-        <p class="section-lede">Buluşma planından katılımcının cebine.</p>
         <ol class="steps">
-          <li>
-            <div class="step-top" aria-hidden="true"><b>01</b><svg viewBox="0 0 48 48"><path d="M8 37h8a8 8 0 0 0 8-8V19a8 8 0 0 1 8-8h8"/><circle cx="8" cy="37" r="3"/><circle cx="40" cy="11" r="3"/></svg></div>
-            <h3>Rotayı çiz</h3>
-            <p>Saat aralığını seç. Parkuru veya etkinlik alanını çiz, buluşma ve mola noktalarını ekle.</p>
-          </li>
-          <li>
-            <div class="step-top" aria-hidden="true"><b>02</b><svg viewBox="0 0 48 48"><path d="M8 8h11v11H8zM29 8h11v11H29zM8 29h11v11H8zM29 29h5v5h6v6H29zM24 8v11m16 5H27m-19 0h11m5 3v13"/></svg></div>
-            <h3>Karekodu paylaş</h3>
-            <p>Ekip kodu telefonundan açar. Katılmak için uygulama indirmek gerekmez.</p>
-          </li>
-          <li>
-            <div class="step-top" aria-hidden="true"><b>03</b><svg viewBox="0 0 48 48"><rect x="14" y="5" width="20" height="38" rx="3"/><path d="M19 16h10m-10 6h10m-10 6h6m-3 9h4"/></svg></div>
-            <h3>Özeti gör, katıl</h3>
-            <p>Katılımcı rotayı, saati ve buluşma yerini görür. Misafir olarak konum paylaşmadan da katılabilir.</p>
-          </li>
+          <li><div class="step-sign" aria-hidden="true"><span>01</span><svg viewBox="0 0 48 48"><path d="M8 37h8a8 8 0 0 0 8-8V19a8 8 0 0 1 8-8h8"/><circle cx="8" cy="37" r="3"/><circle cx="40" cy="11" r="3"/></svg></div><h3>Rotayı çiz</h3><p>Parkuru veya etkinlik alanını çiz. Saati, buluşma yerini ve mola noktalarını ekle.</p></li>
+          <li><div class="step-sign" aria-hidden="true"><span>02</span><svg viewBox="0 0 48 48"><path d="M8 8h11v11H8zM29 8h11v11H29zM8 29h11v11H8zM29 29h5v5h6v6H29zM24 8v11m16 5H27m-19 0h11m5 3v13"/></svg></div><h3>Karekodu paylaş</h3><p>Ekip karekodu telefonundan okutur. Bunun için uygulama indirmek gerekmez.</p></li>
+          <li><div class="step-sign" aria-hidden="true"><span>03</span><svg viewBox="0 0 48 48"><rect x="14" y="5" width="20" height="38" rx="3"/><path d="M19 16h10m-10 6h10m-10 6h6m-3 9h4"/></svg></div><h3>Özeti gör, katıl</h3><p>Katılımcı rotayı, saati ve buluşma yerini görür. Misafir olarak konum paylaşmadan da katılabilir.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="band junction" id="yol-ayrimi" aria-labelledby="ayrim-baslik" data-scene>
+    <section class="band alternate" id="kimler-icin" aria-labelledby="kimler-baslik">
       <div class="wrap">
-        <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Yol ayrımı / Canlı takip</p>
-        <h2 id="ayrim-baslik">Biri rotadan ayrılırsa?</h2>
-        <p class="section-lede">Aynı anı iki taraftan izle. Bu bir gösterim; gerçek bildirim gönderilmez.</p>
-        <div class="junction-grid">
-          <article class="field-card">
-            <header class="card-head"><span class="sheet-number">02</span><h3>Katılımcı</h3></header>
-            <div class="junction-map map">
-              <svg viewBox="0 90 520 230" aria-hidden="true">
-                <use href="#parkur" class="track-base"/>
-                <use href="#parkur" class="track-steady"/>
-                <path id="sapak" class="branch" d="M243 177Q276 186 302 207T370 242"/>
-                <circle class="map-dot" cx="171" cy="191" r="8"/>
-                <g class="help-marker">
-                  <circle class="help-wave" cx="370" cy="242" r="18"/>
-                  <path class="help-map-shape" d="M365 231h10l6 6v10l-6 6h-10l-6-6v-10z"/>
-                </g>
-                <g class="stray-marker">
-                  <circle class="stray-dot" r="8"/>
-                  <path class="stray-triangle" d="M0-12 12 10h-24z"/>
-                </g>
-              </svg>
-            </div>
-            <div class="card-foot">
-              <p>Yardıma ihtiyacın varsa organizatöre haber ver.</p>
-              <button class="button primary help-trigger" type="button" hidden>Yardım iste <span aria-hidden="true">↗</span></button>
-            </div>
+        <p class="eyebrow">03 / Kimler için?</p>
+        <h2 id="kimler-baslik">Yol farklı, amaç aynı.</h2>
+        <div class="sports">
+          <article>
+            <img src="foto/01-grup-kosu.jpg" width="800" height="1202" alt="Geniş bir caddede maraton koşan kalabalık" loading="lazy">
+            <div><h3>Koşu kulüpleri</h3><p>Tempo grupları ayrılsa da ekip aynı parkurda.</p></div>
           </article>
-
-          <article class="field-card organizer">
-            <header class="card-head"><span class="sheet-number">03</span><h3>Organizatör</h3></header>
-            <div class="organizer-body">
-              <p class="field-event">Örnek etkinlik <strong>MrMerkuş Doğa Yürüyüşü</strong></p>
-              <ol class="events">
-                <li><i class="mark on-route" aria-hidden="true"></i><span><strong>Rotada</strong><small>Konum rotanın içinde.</small></span></li>
-                <li class="deviation-row"><i class="mark off-route" aria-hidden="true"></i><span><strong>Rotadan saptı</strong><small>Son konum, rotanın dışında.</small></span></li>
-                <li class="help-preview"><i class="mark help" aria-hidden="true"></i><span><strong>Yardım istendi</strong><small>İstek organizatörün panelinde görünür.</small></span></li>
-              </ol>
-            </div>
+          <article>
+            <img src="foto/03-orman-yuruyus.jpg" width="1400" height="794" alt="Orman kenarındaki patikada birlikte yürüyen beş kişi" loading="lazy">
+            <div><h3>Doğa yürüyüşü grupları</h3><p>Patika çatallandığında kimin rotadan ayrıldığını gör.</p></div>
           </article>
-        </div>
-        <ul class="legend" aria-label="Diğer etkinlik durumları">
-          <li><i class="mark absent" aria-hidden="true"></i> Katılmadı / ayrıldı</li>
-          <li><i class="mark off-route" aria-hidden="true"></i> Bağlantı koptu</li>
-          <li><i class="mark help" aria-hidden="true"></i> Hareketsizlik uyarısı</li>
-          <li><i class="mark finish" aria-hidden="true"></i> Bitirdi</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="band paper gallery" id="ekranlar" aria-labelledby="ekran-baslik" hidden>
-      <div class="wrap">
-        <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Sağsalim uygulaması</p>
-        <h2 id="ekran-baslik">Uygulamadan kareler</h2>
-        <div class="phones">
-          <figure><img data-src="ekran/ana.png" width="390" height="844" alt="Uygulamanın etkinlik listesi"><figcaption>Ana sayfa</figcaption></figure>
-          <figure><img data-src="ekran/panel.png" width="390" height="844" alt="Organizatörün canlı etkinlik paneli"><figcaption>Organizatör paneli</figcaption></figure>
-          <figure><img data-src="ekran/giris.png" width="390" height="844" alt="E-posta ve şifreyle giriş ekranı"><figcaption>Giriş</figcaption></figure>
+          <article>
+            <img src="foto/04-bisiklet-grubu.jpg" width="1600" height="1067" alt="Güneş ufuktayken kırsal yolda birlikte pedal çeviren bisikletçiler" loading="lazy">
+            <div><h3>Bisiklet ekipleri</h3><p>Grup sürüşünde kim geride kaldı, kim yardım istedi?</p></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="band paper return" id="gizlilik" aria-labelledby="donus-baslik" data-scene>
+    <section class="band privacy-band" id="gizlilik" aria-labelledby="gizlilik-baslik">
       <div class="wrap">
-        <div class="return-intro">
+        <div class="privacy-grid">
           <div>
-            <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Dönüş / Gizlilik</p>
-            <h2 id="donus-baslik">Parkur biter.<br>Konum izi kalmaz.</h2>
+            <p class="eyebrow">04 / Gizlilik</p>
+            <h2 id="gizlilik-baslik">Konumumu kim görür?</h2>
+            <p class="lede">Paylaştığın konumu diğer katılımcılar değil, yalnızca etkinliğin organizatörü görür.</p>
           </div>
-          <figure class="finish-field map">
-            <svg viewBox="0 0 320 130" aria-hidden="true">
-              <path class="finish-track" d="M0 109h77q31 0 40-24t41-23h80"/>
-              <g class="finish-flag">
-                <path d="M238 68V22h49v30h-49" fill="var(--surface)" stroke="currentColor" stroke-width="3"/>
-                <path d="M238 22h16v10h-16zm16 10h16v10h-16zm16-10h17v10h-17zm0 20h17v10h-17zm-32 0h16v10h-16z" fill="currentColor"/>
-              </g>
-            </svg>
-            <figcaption><b>04</b> Bitiş <span><i class="mark finish" aria-hidden="true"></i> Bitirdi</span></figcaption>
-          </figure>
+          <dl class="privacy-facts">
+            <div><dt>Bitişten 1 saat sonra</dt><dd>Organizatörün konum erişimi kapanır. Kayıtlar otomatik olarak silinir.</dd></div>
+            <div><dt>Dilediğin zaman</dt><dd>“Etkinlikten ayrıl” ile paylaşımı durdurabilir, rızanı geri alabilirsin.</dd></div>
+          </dl>
         </div>
-        <dl class="privacy-facts">
-          <div><dt>Konumumu kim görür?</dt><dd>Paylaştığın konumu diğer katılımcılar değil, yalnızca etkinliğin organizatörü görür.</dd></div>
-          <div><dt>Ne zaman silinir?</dt><dd>Organizatörün konum erişimi bitişten 1 saat sonra kapanır. Kayıtlar bu süre dolduğunda çalışan otomatik temizleme işlemiyle silinir.</dd></div>
-          <div><dt>Fikrimi değiştirirsem?</dt><dd>“Etkinlikten ayrıl” ile konum paylaşımını durdurur ve açık rızanı geri alırsın.</dd></div>
-        </dl>
-        <div class="legal" id="kvkk">
-          <h3>KVKK aydınlatma metni</h3>
+        <details class="legal" id="kvkk">
+          <summary>KVKK aydınlatma metni</summary>
+          <div class="legal-body">
           <p><strong>Veri sorumlusu:</strong> Sağsalim. <strong>İşlenen veriler:</strong> Ad, telefon, e-posta ve etkinlik süresince açık rızanızla paylaştığınız konum.</p>
           <p><strong>Amaç ve alıcılar:</strong> Kimlik ve iletişim bilgileri katılımı yönetmek ve gerektiğinde sizinle iletişime geçmek için, konum ise etkinlik sırasında rota durumunu değerlendirmek ve yardım gerektiğinde organizatörü bilgilendirmek için işlenir. Veriler, barındırma ve uygulamanın çalışması için Supabase altyapısına aktarılır. Organizatör, misafir katılımları dahil, telefon ve e-posta bilgilerinizi katıldığınız andan etkinlik bitişinden 1 saat sonrasına kadar görebilir; katılımınız ayrılmış olarak kaydedildiğinde bu erişim kapanır.</p>
           <p><strong>Saklama ve rıza:</strong> Bitişten 1 saat sonra konum kayıtları silinmek üzere otomatik temizlemeye girer. Konum paylaşmadan da katılabilirsiniz. Paylaşımı seçerseniz konum, uygulama açıkken işlenir. “Etkinlikten ayrıl” ile rızanızı geri alabilir, paylaşımı durdurabilir ve bu katılımın konum kayıtlarını silebilirsiniz.</p>
           <p>Hesap bilgileriniz (ad, telefon, e-posta) hesabınız silinene dek saklanır; silme ve diğer haklar için e-postayla başvurabilirsiniz.</p>
           <p><strong>Haklar ve başvuru:</strong> 6698 sayılı Kanun’un 11. maddesi kapsamındaki bilgi alma, düzeltme, silme ve diğer haklarınız için <a class="text-link" href="mailto:berkanazoy@gmail.com">e-postayla başvurabilirsiniz</a>.</p>
         </div>
+        </details>
       </div>
     </section>
 
-    <section class="band endcap" id="iletisim" aria-labelledby="iletisim-baslik">
+    <section class="band alternate endcap" id="iletisim" aria-labelledby="iletisim-baslik">
       <div class="wrap endcap-inner">
         <div>
-          <p class="eyebrow"><span class="trail-tick" aria-hidden="true"></span> Bir sonraki buluşma</p>
+          <p class="eyebrow">05 / Bir sonraki buluşma</p>
           <h2 id="iletisim-baslik">Sıradaki rota senin.</h2>
+          <p class="lede">Ekibinle bir sonraki koşuyu, sürüşü veya yürüyüşü planla.</p>
         </div>
-        <div class="actions">
-          <a class="button primary" href="sagsalim.apk" download>Android için indir <span aria-hidden="true">↓</span></a>
-          <a class="button" href="app/">Web’de aç <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="mailto:berkanazoy@gmail.com">Bize yaz</a>
+        <div class="endcap-actions">
+          <div class="actions">
+            <a class="button primary" href="sagsalim.apk" download>Android için indir <span aria-hidden="true">↓</span></a>
+            <a class="button" href="app/">Tarayıcıda aç <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="text-link" href="mailto:berkanazoy@gmail.com">Bize yaz <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -202,7 +252,8 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="index.html"><img src="favicon.png" alt="" width="36" height="36">Sağsalim</a>
+      <a class="brand" href="index.html" aria-label="Sağsalim ana sayfa"><img src="wordmark.png" width="480" height="134" alt="Sağsalim"></a>
+      <p><strong>Fotoğraflar:</strong> Daniel Stiel, McCarthy Beckan, Timur Shakerzianov, David Dvořáček, streetsh, Felix yu / Unsplash</p>
       <a class="text-link" href="#kvkk">KVKK aydınlatma metni</a>
     </div>
   </footer>
