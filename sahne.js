@@ -260,6 +260,80 @@
     }));
   }
 
+  /* Üç spor: telefonlar sırayla öne çıkar, harita yumuşakça yakınlaşıp uzaklaşır; hareket azaltılmışsa durağan kalır. */
+  const phones = document.querySelector('[data-phones]');
+  if (phones) {
+    const row = phones.querySelector('[data-phone-row]');
+    const controls = phones.querySelector('[data-phones-controls]');
+    const sportButtons = [...controls.querySelectorAll('[data-sport]')];
+    const items = [...phones.querySelectorAll('[data-phone]')].map((el) => {
+      const route = el.querySelector('[data-route]');
+      const a = Number(el.dataset.from);
+      const b = Number(el.dataset.to);
+      return { el, route, len: route.getTotalLength(), zoom: Number(el.dataset.zoom), a, b, rest: (a + b) / 2,
+        world: el.querySelector('[data-world]'), marker: el.querySelector('[data-marker]') };
+    });
+    const VW = 200;
+    const VH = 300;
+    const TURN = 7600;
+    const smooth = (t) => t * t * (3 - 2 * t);
+    let active = -1;
+    let elapsed = 0;
+    let frame = 0;
+    let lastNow = 0;
+
+    const draw = (item, t, p) => {
+      const pt = item.route.getPointAtLength(item.len * t);
+      const z = 1 + (item.zoom - 1) * p;
+      const vx = VW / 2 + (pt.x - VW / 2) * p;
+      const vy = VH / 2 + (pt.y - VH / 2) * p;
+      item.world.setAttribute('transform', `translate(${(VW / 2 - z * vx).toFixed(2)} ${(VH / 2 - z * vy).toFixed(2)}) scale(${z.toFixed(3)})`);
+      item.marker.setAttribute('transform', `translate(${pt.x.toFixed(2)} ${pt.y.toFixed(2)}) scale(${(1 / z ** .8).toFixed(3)})`);
+    };
+    const settle = (i) => {
+      active = i;
+      items.forEach((item, k) => {
+        item.el.toggleAttribute('data-active', k === i);
+        if (k !== i) draw(item, item.rest, 0);
+      });
+      sportButtons.forEach((button, k) => (k === i ? button.setAttribute('aria-current', 'true') : button.removeAttribute('aria-current')));
+      if (row.scrollWidth > row.clientWidth + 2) {
+        const el = items[i].el;
+        row.scrollTo({ left: el.offsetLeft - (row.clientWidth - el.clientWidth) / 2, behavior: motion.matches ? 'smooth' : 'auto' });
+      }
+    };
+    const tick = (now) => {
+      elapsed += Math.min(now - lastNow, 100);
+      lastNow = now;
+      if (elapsed >= TURN) {
+        elapsed = 0;
+        settle((active + 1) % items.length);
+      }
+      const u = elapsed / TURN;
+      const p = u < .3 ? smooth(u / .3) : u < .78 ? 1 : smooth((1 - u) / .22);
+      const item = items[active];
+      draw(item, item.a + (item.b - item.a) * smooth(u), p);
+      frame = requestAnimationFrame(tick);
+    };
+
+    items.forEach((item) => draw(item, item.rest, 0));
+    controls.hidden = false;
+    const pausePhones = playback(phones, phones.querySelector('[data-phones-pause]'), (running) => {
+      phones.toggleAttribute('data-running', running);
+      cancelAnimationFrame(frame);
+      if (!running) return;
+      if (active < 0) settle(0);
+      lastNow = performance.now();
+      frame = requestAnimationFrame(tick);
+    });
+    sportButtons.forEach((button, i) => button.addEventListener('click', () => {
+      pausePhones(true);
+      elapsed = 0;
+      settle(i);
+      draw(items[i], items[i].rest, 1);
+    }));
+  }
+
   const notice = document.querySelector('#kvkk');
   const showNotice = () => {
     if (location.hash === '#kvkk') notice.open = true;

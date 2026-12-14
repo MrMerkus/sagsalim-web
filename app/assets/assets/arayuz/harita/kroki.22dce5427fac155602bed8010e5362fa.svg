@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>Belgrad Ormanı, Caddebostan ve Aydos için şematik parkurlar</title>
+  <view id="orman-telefon" viewBox="170 90 480 650"/>
+  <view id="orman-panel" viewBox="95 50 625 720"/>
+  <view id="orman-ozet" viewBox="0 255 800 400"/>
+  <view id="sahil" viewBox="0 805 800 270"/>
+  <view id="aydos" viewBox="0 1090 800 360"/>
+  <view id="aydos-acik" viewBox="0 1090 800 360"/>
+  <g id="acik"/><g id="yakindan"/><g id="yakindan-acik"/><g id="ozet"/><g id="ozet-acik"/><g id="bos"/><g id="bos-acik"/>
+  <defs>
+    <style>
+      @font-face{font-family:Fira;src:url("font/FiraSans-SemiBold.ttf");font-weight:600}
+      svg{--kagit:#293532;--orman:#35483B;--yazi:#E8EDE0;--su:#2C4247;--su-cizgi:#526F73;--arazi:#849786;--rota:#ADDAC3;--rota-dis:#20312A}
+      svg:has(> :is(#acik,#yakindan-acik,#ozet-acik,#aydos-acik,#bos-acik):target){--kagit:#E3E6D7;--orman:#CCD8C3;--yazi:#293A2D;--su:#BBD4D5;--su-cizgi:#7B9C9C;--arazi:#68806F;--rota:#2A6757;--rota-dis:#F1F4E7}
+      svg:has(> :is(#yakindan,#yakindan-acik,#ozet,#ozet-acik):target) .yer,
+      svg:has(> :is(#ozet,#ozet-acik):target) .yazi{display:none}
+      svg:has(> :is(#bos,#bos-acik):target) :is(.yer,.yazi,.dis,.parkur,.nokta){display:none}
+      .zemin{fill:var(--kagit)}.orman{fill:var(--orman)}.su{fill:var(--su);stroke:var(--su-cizgi)}
+      .yazi,.yer{font:600 24px Fira,sans-serif;fill:var(--yazi);paint-order:stroke;stroke:var(--kagit);stroke-width:6px;stroke-linejoin:round}
+      .yer{letter-spacing:3px}
+      .orman-etiket{font-size:18px;stroke-width:5px}
+      .orman-adi{font-size:20px}
+      .yol{fill:none;stroke:var(--arazi);stroke-opacity:.63;stroke-width:3;stroke-linecap:round}
+      .patika{fill:none;stroke:var(--arazi);stroke-opacity:.7;stroke-width:2;stroke-dasharray:5 7}
+      .parkur{fill:none;stroke:var(--rota);stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+      .dis{fill:none;stroke:var(--rota-dis);stroke-width:13;stroke-linejoin:round;stroke-linecap:round}
+      .nokta{fill:var(--yazi);stroke:var(--rota-dis);stroke-width:4}
+      .kontur{fill:none;stroke:var(--arazi);stroke-opacity:.27;stroke-width:2}
+    </style>
+    <pattern id="izgara" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#b4c5b9" stroke-width="1" opacity=".12"/></pattern>
+    <pattern id="agac" width="36" height="32" patternUnits="userSpaceOnUse"><path d="m19 8-4 7h8zm0 7v4M7 24l-2 4h4z" fill="none" style="stroke:var(--arazi)" stroke-width="1" opacity=".38"/></pattern>
+    <path id="orman-rotasi" d="M324 597 C293 592 284 571 290 549 S284 520 306 502 C330 484 317 456 329 439 S358 420 371 404 C387 382 376 364 396 349 S416 323 430 316 C458 300 476 313 495 307 S533 313 542 338 C560 364 543 381 549 396 S557 422 533 438 C502 455 510 482 489 505 S460 517 441 544 C424 568 413 581 394 582 S360 602 324 597Z"/>
+    <path id="sahil-rotasi" d="M112 917 C183 908 221 925 275 941 S352 963 412 958 S488 933 536 939 S625 949 684 967"/>
+    <path id="aydos-rotasi" d="M265 251 C226 244 211 223 242 196 S275 161 264 134 C248 102 296 78 332 111 S392 115 424 93 C477 61 553 69 544 111 S572 148 591 172 C631 221 530 258 489 242 S418 208 375 236 S318 260 265 251Z"/>
+  </defs>
+  <rect width="800" height="800" class="zemin"/>
+  <path class="orman" d="M0 60 188 0h389l21 66-77 141-92 53-61 94-73-22-125 37L0 325ZM601 106 800 42v758H574l-20-137 47-98 8-121 57-104-77-96ZM0 444l151-39 78 63-22 96 70 98-54 138H0Z"/>
+  <path fill="url(#agac)" d="M0 60 188 0h389l21 66-77 141-92 53-61 94-73-22-125 37L0 325ZM601 106 800 42v758H574l-20-137 47-98 8-121 57-104-77-96ZM0 444l151-39 78 63-22 96 70 98-54 138H0Z"/>
+  <path class="su" stroke-width="2" d="M0 602q54-18 86 25t52 32q38 4 39 85l-16 56H0Z"/>
+  <path class="kontur" d="M17 255c61-21 74-120 174-138s153 15 254-120M-20 294c115-24 122-123 218-146s151 13 257-105M-10 314c136-35 134-116 214-138s154-1 241-78M797 180q-104-6-102 109t-46 197q-29 94 72 308m86-585q-90-1-78 90t-38 191q-34 110 58 316M12 492q89-67 149 3t38 119"/>
+  <rect width="800" height="800" fill="url(#izgara)"/>
+  <path class="yol" d="M96 800q42-99 137-118t133-58q120-21 188-96t55-156q-24-110 86-233l36-140M0 385q123 41 215 14t183-114q116-108 227-100l175-52"/>
+  <path class="patika" d="M125 497 220 524l69 0m40-85-58-27-58-54-40-111m213 116-42-47 28-49m58 49 14-84 75-43m34 219 49 30 64 15 77 83M418 573l53 49 37 64 34 114m-38-352-81-21-52-23m84 128-39-40-82-21"/>
+  <text class="yer orman-adi" x="410" y="204" text-anchor="middle">BELGRAD ORMANI</text>
+  <use href="#orman-rotasi" class="dis"/><use href="#orman-rotasi" class="parkur"/>
+  <circle class="nokta" cx="324" cy="597" r="9"/><circle class="nokta" cx="430" cy="316" r="9"/><circle class="nokta" cx="489" cy="505" r="8"/>
+  <text class="yazi orman-etiket" x="326" y="626" text-anchor="middle">Neşet Suyu</text>
+  <text class="yazi orman-etiket" x="439" y="289" text-anchor="middle">Bent Kavşağı</text>
+  <text class="yazi orman-etiket" x="455" y="500" text-anchor="end">Çınar Durağı</text>
+  <g transform="translate(0 805)">
+    <rect width="800" height="270" class="orman"/>
+    <path d="M0 24q168 33 326 10t474 22M32 0l30 94m127-94 20 103m64-103 37 126m120-126-12 138m126-138-27 128m155-128-17 138m103-138-19 155" class="yol"/>
+    <path class="su" d="M0 163q114-10 223 31t263 14q98-20 189 7t125 27V270H0Z"/>
+    <path class="kontur" d="M0 188q114-10 223 31t263 14q98-20 189 7t125 27"/>
+    <rect width="800" height="270" fill="url(#izgara)"/>
+    <text class="yer" x="400" y="77" text-anchor="middle">CADDEBOSTAN SAHİLİ</text>
+  </g>
+  <use href="#sahil-rotasi" class="dis"/><use href="#sahil-rotasi" class="parkur"/>
+  <circle class="nokta" cx="112" cy="917" r="10"/><circle class="nokta" cx="412" cy="958" r="10"/><circle class="nokta" cx="684" cy="967" r="10"/>
+  <text class="yazi kucuk" x="112" y="959" text-anchor="middle">Başlangıç</text><text class="yazi kucuk" x="412" y="1000" text-anchor="middle">İskele</text><text class="yazi kucuk" x="684" y="1009" text-anchor="middle">Bitiş</text>
+  <g transform="translate(0 1090)">
+    <rect width="800" height="360" class="zemin"/>
+    <path class="orman" d="M0 0h800v126q-87 41-190 11T398 158 187 96 0 141ZM0 293q112-75 244-49t287 42 269-76v150H0Z"/>
+    <path class="su" stroke-width="2" d="M0 142q124-43 176 10t-12 74q-41 7-62 46T0 293Z"/>
+    <path class="kontur" d="M800 143q-101 25-172-8T451 148 292 81M800 165q-104 26-172-5t-173 11-160-65M27 320q65-97 180-96"/>
+    <path class="patika" d="M207 360q8-95 97-142t81-114q4-44 45-104M800 194q-125-39-210-26t-111 31-120-20"/>
+    <rect width="800" height="360" fill="url(#agac)"/>
+    <use href="#aydos-rotasi" class="dis"/><use href="#aydos-rotasi" class="parkur"/>
+    <circle class="nokta" cx="265" cy="251" r="10"/><circle class="nokta" cx="424" cy="93" r="8"/><circle class="nokta" cx="489" cy="242" r="8"/>
+  </g>
+</svg>

@@ -373,11 +373,56 @@ em { display: block; color: var(--accent); font-style: normal; }
 }
 .milestones li:first-child .checkpoint { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 
-.screen-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(1rem, 4vw, 3rem); }
-.screen-grid .lede { margin-top: .6rem; }
-.screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.55rem, 2vw, 1.3rem); }
-.screens img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: clamp(.7rem, 1.5vw, 1.4rem); }
-.screens figcaption { margin-top: .45rem; color: var(--muted); text-align: center; font-size: .875rem; font-weight: 600; }
+.sports-band .lede { max-width: 46ch; }
+.phones { --komur: #22262b; --kehribar: #f5a524; --petrol: #17566a; --kum: #f2ebd9; }
+.phone-row { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3.5vw, 2.8rem); align-items: start; }
+.phone-item { min-width: 0; display: grid; justify-items: center; text-align: center; }
+.phone-item h3 { margin-top: 1rem; }
+.phone-item p { margin-top: .3rem; max-width: 30ch; color: var(--muted); }
+.phone {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(100%, 15.5rem);
+  aspect-ratio: 9 / 18;
+  overflow: hidden;
+  border: 5px solid var(--komur);
+  border-radius: 2rem;
+  outline: 1px solid var(--line);
+  background: var(--komur);
+  color: #faf6ea;
+  text-align: start;
+  transition: box-shadow .5s, opacity .5s;
+}
+.phone-top { display: grid; padding: .7rem .9rem .55rem; line-height: 1.2; }
+.phone-top strong { font-size: .9375rem; }
+.phone-top span { font-size: .75rem; color: #c9c3b0; }
+.phone svg { width: 100%; height: 100%; background: var(--kum); }
+.phone-card { display: flex; align-items: center; gap: .6rem; padding: .65rem .9rem .8rem; line-height: 1.2; }
+.phone-card strong, .phone-card span { display: block; }
+.phone-card strong { font-size: .9375rem; }
+.phone-card span { font-size: .75rem; color: #c9c3b0; }
+.phone-card .mark { --status: #72bdd1; }
+.m-land { fill: var(--kum); }
+.m-block { fill: #e3d9be; }
+.m-park { fill: var(--petrol); fill-opacity: .16; }
+.m-water { fill: var(--petrol); fill-opacity: .82; }
+.m-river { fill: none; stroke: var(--petrol); stroke-width: 70; stroke-linecap: round; }
+.m-riverin { fill: none; stroke: #f2ebd9; stroke-opacity: .16; stroke-width: 52; stroke-linecap: round; }
+.m-lane { fill: none; stroke: #f2ebd9; stroke-opacity: .5; stroke-width: 1.4; stroke-dasharray: 1 9; stroke-linecap: round; transform: translate(10 0); }
+.m-road { fill: none; stroke: #fbf7ec; stroke-width: 5; stroke-linecap: round; }
+.m-contour { fill: none; stroke: var(--petrol); stroke-opacity: .32; stroke-width: 1.2; }
+.m-casing, .m-line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.m-casing { stroke: var(--komur); stroke-width: 7; }
+.m-line { stroke: var(--kehribar); stroke-width: 3.6; }
+.m-ring { fill: var(--kum); stroke: var(--komur); stroke-width: 2.4; }
+.m-dot { fill: var(--petrol); }
+.phones-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem; margin-top: 1.4rem; }
+.phones-controls .scene-buttons { margin-top: 0; padding: 0; }
+.phones-controls .pause { min-height: 40px; border: 1px solid var(--seam); background: var(--surface); }
+.phones[data-running] .phone-item:not([data-active]) .phone { opacity: .6; }
+.phone-item[data-active] .phone { box-shadow: 0 0 0 3px var(--kehribar); }
+.phones[data-running] .phone-item[data-active] .phone { box-shadow: 0 0 0 3px var(--kehribar), 0 .8rem 2rem rgb(0 0 0 / .28); }
 
 .privacy-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1rem, 4vw, 3rem); align-items: center; }
 .privacy-grid .lede, .endcap .lede { margin-top: .6rem; }
@@ -438,7 +483,7 @@ em { display: block; color: var(--accent); font-style: normal; }
   .arrow.next { right: .55rem; }
   .dots { bottom: .55rem; }
   .hero-next { margin-block: .1rem .3rem; }
-  .section-intro, .demo-screen, .privacy-grid, .screen-grid { grid-template-columns: minmax(0, 1fr); }
+  .section-intro, .demo-screen, .privacy-grid { grid-template-columns: minmax(0, 1fr); }
   .route-band { padding-top: 1.85rem; }
   .section-intro { gap: .55rem; margin-bottom: 1rem; }
   .demo { padding: .4rem; border-radius: 17px; }
@@ -462,6 +507,9 @@ em { display: block; color: var(--accent); font-style: normal; }
   .milestones li { grid-template-columns: 2.5rem minmax(0, 1fr); }
   .milestones a { grid-column: 2; justify-self: start; }
   .endcap-inner { display: grid; align-items: start; }
+  .phone-row { display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .3rem .1rem .9rem; margin-inline: -.1rem; overscroll-behavior-x: contain; }
+  .phone-item { flex: 0 0 min(72%, 15.5rem); scroll-snap-align: center; }
+  .phone-item p { max-width: none; }
 }
 
 /* Metin sayfaları (hesap silme) */
